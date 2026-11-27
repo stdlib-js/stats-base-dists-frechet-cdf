@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-11-27)
 
 <section class="commits">
 
@@ -12,6 +12,8 @@
 
 <details>
 
+-   [`c1c04fe`](https://github.com/stdlib-js/stdlib/commit/c1c04fedb76c60a42128c1a27d3ffd1fe7901d53) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/cdf` [(#16825)](https://github.com/stdlib-js/stdlib/pull/16825) _(by Razeen Shaheed)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`7d32827`](https://github.com/stdlib-js/stdlib/commit/7d32827ffec50aa3b689db5f5b3a52b9d383af2c) - **test:** migrate `stats/base/dists/frechet/cdf` to ULP-based assertions [(#16242)](https://github.com/stdlib-js/stdlib/pull/16242) _(by Athan Reines)_
 -   [`35566af`](https://github.com/stdlib-js/stdlib/commit/35566af0add64775e60422fd16e50e1bec3947e7) - **docs:** fix C examples in READMEs [(#11229)](https://github.com/stdlib-js/stdlib/pull/11229) _(by anee3, Athan Reines)_
 -   [`f5199d6`](https://github.com/stdlib-js/stdlib/commit/f5199d619314724b7b0627f41aba3114b559cec8) - **bench:** update random value generation for `stats/base/dists/frechet` [(#10317)](https://github.com/stdlib-js/stdlib/pull/10317) _(by Lokesh Ranjan, Philipp Burckhardt)_
@@ -27,11 +29,12 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Lokesh Ranjan
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Shubham
 -   anee3
 
